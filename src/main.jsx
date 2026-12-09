@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
-const characters = Array.from({ length: 11 }, (_, i) => ({
+const characters = Array.from({ length: 31 }, (_, i) => ({
   id: `p${String(i + 1).padStart(2, '0')}`,
   src: `./images/character/p${String(i + 1).padStart(2, '0')}.png`,
 }));
